@@ -1,0 +1,22 @@
+# Quartus generated files/folders
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+tmp/
+*.qws
+*.smsg
+*.summary
+*.rpt
+*.jdi
+*.sof
+*.pof
+*.done
+*.pin
+*.bak
+*.tmp
+
+# OS / editor
+.DS_Store
+.vscode/
